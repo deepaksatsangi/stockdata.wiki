@@ -5,13 +5,13 @@ Endpoint: https://21q4zfjyva.execute-api.us-east-1.amazonaws.com/stg/
 Method: POST
 
 Sample:RequestBody:
-`{`
-`"symbol": "GOOG",`
-`"periodType": "year",`
-`"period": "1",`
-`"frequencyType": "daily",`
-`"frequency": 1`
-`}`
+___`{`___
+___`"symbol": "GOOG",`___
+___`"periodType": "year",`___
+___`"period": "1",`___
+___`"frequencyType": "daily",`___
+___`"frequency": 1`___
+___`}`___
 
 
 For **periodType**: <p> 
