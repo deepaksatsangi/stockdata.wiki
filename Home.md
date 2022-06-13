@@ -17,7 +17,7 @@ For periodType: Valid values arepday, month, year, or ytd (year to date)
 
 
 
-For period:
+For period:<p>
 
 If periodType is day: valid period values 1, 2, 3, 4, 5, 10
 If periodType is month: valid period values 1, 2, 3, 6
