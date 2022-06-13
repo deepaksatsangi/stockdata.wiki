@@ -13,12 +13,12 @@ Sample:RequestBody:{
 }
 
 
-For periodType: Valid values are <p>
-`day, month, year, or ytd` (year to date)
+For **periodType**: <p> 
+Valid values are `day, month, year, or ytd` (year to date)
 
 
 
-For period:<p>
+For **period**:<p>
 
 * If periodType is day: valid period values `1, 2, 3, 4, 5, 10`
 * If periodType is month: valid period values `1, 2, 3, 6`
@@ -27,7 +27,7 @@ For period:<p>
 
 
 
-For frequencyType: Valid frequencyTypes by periodType <p>
+For **frequencyType**: Valid frequencyTypes by periodType <p>
 
 * If periodType isday: frequencyType valid value `minute`
 * if periodType is month: frequencyType valid value `daily, weekly`
@@ -36,7 +36,7 @@ For frequencyType: Valid frequencyTypes by periodType <p>
 
 
 
-For frequency: Valid frequencies by frequencyType <p>
+For **frequency**: Valid frequencies by frequencyType <p>
 
 * if frequencyType is minute: valid values are `1, 5, 10, 15, 30`
 * if frequencyType is daily:valid value is `1`
