@@ -13,7 +13,8 @@ Sample:RequestBody:{
 }
 
 
-For periodType: Valid values arepday, month, year, or ytd (year to date)
+For periodType: Valid values are <p>
+`day, month, year, or ytd` (year to date)
 
 
 
