@@ -32,6 +32,9 @@ See below a sample of the daily closing price. So the EMA of the last 26 records
 
 Signal Line and the MACD Histogram can be calculated also.
 
+A good site to give all formulas in excel, refer to this one also - https://fairmontequities.com/how-to-calculate-the-macd/
+
+
 ​
 
 
