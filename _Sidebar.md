@@ -1,3 +1,3 @@
-[Indicator](https://github.com/deepaksatsangi/stockdata/wiki/Create-Bearish-or-Bullish-Indicators-using-MACD)
+[Indicator](https://github.com/deepaksatsangi/stockdata/wiki/Technical-Indicator)
 
 * [MACD](https://github.com/deepaksatsangi/stockdata/wiki/macd)
