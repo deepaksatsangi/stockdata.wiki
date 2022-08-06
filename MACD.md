@@ -14,20 +14,18 @@ The EMA is designed to improve on the idea of an [SMA](https://www.investopedia.
 So what is SMA (Simple Moving Average), SMA is a simple average only - is an arithmetic [moving average](https://www.investopedia.com/terms/m/movingaverage.asp) calculated by adding recent prices and then dividing that figure by the number of time periods in the calculation average.
 
 Now how to add more weight to SMA to get EMA. Basically, the formula for calculating the EMA is a matter of using a multiplier and starting with the SMA. The formula for calculating the weighting multiplier looks like this:
-> * Weighted multiplier = 2÷(selected time period+1)
+> * Weighted "multiplier" = 2÷(selected time period+1)
 > * =2÷(10+1)
 > * =0.1818
 > * =18.18%
 
 In this case, we took 10 as the selected time period.
 
-* > EMA = price(t) * k + EMA(y) * (1 - k)
-* > t = today
-* > y = yesterday
-* > N = number of days in EMA
-* > k = 2 ÷ (N - 1)
+Finally, the following formula is used to calculate the current EMA:
 
+EMA = Closing price * multiplier + EMA (previous day) * (1-multiplier)
 
+![image](https://user-images.githubusercontent.com/85037096/183254158-e5be5838-7d7b-4ac6-8811-df6162f83bdd.png)
 ​
 
 
