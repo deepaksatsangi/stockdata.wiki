@@ -12,7 +12,7 @@ Using a proprietary algorithm, which will not be a secret to investors either, t
 
 Let us get started!
 
-## Technical Indicators to be used:
+## Create an Algorithm using the following technical indicators:
 
 * [MACD](https://github.com/deepaksatsangi/stockdata/wiki/macd)
 * * [Create Bearish or Bullish Indicators using MACD](https://github.com/deepaksatsangi/stockdata/wiki/Create-Bearish-or-Bullish-Indicators-using-MACD)
@@ -20,7 +20,10 @@ Let us get started!
 * AI/ML(Machine Learning) based indicators - TBD
 * Few others - TBD
 
-## User Interface
+## How to run the Algorithm for backtesting
+TBD
+
+## Create User Interface
 [User-Interface](https://github.com/deepaksatsangi/stockdata/wiki/User-Interface)
 
 ## How to collect historical data
