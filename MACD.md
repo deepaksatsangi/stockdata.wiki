@@ -15,9 +15,19 @@ So what is SMA (Simple Moving Average), SMA is a simple average only - is an ari
 
 Now how to add more weight to SMA to get EMA. Basically, the formula for calculating the EMA is a matter of using a multiplier and starting with the SMA. The formula for calculating the weighting multiplier looks like this:
 > * Weighted multiplier = 2÷(selected time period+1)
-> > * =2÷(10+1)
-> > * =0.1818
-> > * =18.18%
+> * =2÷(10+1)
+> * =0.1818
+> * =18.18%
+
+In this case, we took 10 as the selected time period.
+
+> EMA = price(t) * k + EMA(y) * (1 - k)
+> t = today
+> y = yesterday
+> N = number of days in EMA
+> k = 2 ÷ (N - 1)
+
+
 ​
 
 
