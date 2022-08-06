@@ -16,7 +16,13 @@ Application requirements:
 * * success //success is how much % it changes after the last Bearish or Bullish indicator: -1.0% or +0.5%
 
 # User Interface
-* * Allow the user to add a stock symbol for which the user wanted to see bearish and bullish indicators. The user would also like to see how the indicator performed historically. So we have to run the indicator program daily from the last 2 years or 5 years whatever is given by the user. We will allow to back maximum 10 years.
+* * Allow the user to add a stock symbol for which the user wanted to see bearish and bullish indicators. 
+The user would also like to see how the indicator performed historically. 
+* * So we have to run the indicator program for the last 2 years or 5 years whatever is given by the user. We will allow a backing for a maximum of 10 years.
+* * Plot MACD chart with indicator sign bearish or bullish
+* * Below the chart raw data in the table.
+* * Allow user to download the raw data in .csv file
+
 
 
 
