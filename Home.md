@@ -1,6 +1,8 @@
 Welcome to the stock data analysis, prediction, and auto trade project.
 
-Many investors are looking to find ways to make money on day trading but struggling to find buy or sell entry points on a particular stock. Using a proprietary algorithm, which will not be a secret to investors either, the auto stock trader will identify the potential points of entry and exit throughout the day and automatically place the trade on the investor's brokerage accounts. An algorithm will be created to identify entry and exit points using multiple indicators, and predict the probability of profit based on historical data backtesting. The auto trader will also have stop loss configured by the user to protect from losses. 
+Many investors are looking to find ways to make money on day trading but struggling to find indicators of when to buy or sell a particular stock. The fast movement in the stock market makes them difficult to exit at the right time also. 
+
+Using a proprietary algorithm, which will not be a secret to investors either, the auto stock trader will identify the potential points of entry and exit throughout the day and automatically place the trade on the investor's brokerage accounts. An algorithm will be created to identify entry and exit points using multiple indicators, and predict the probability of profit based on historical data backtesting. The auto trader will also have stop loss configured by the user to protect from losses. 
 ## What we need to do:
 So, we have to create an algorithm first with multiple technical indicators. 
 
