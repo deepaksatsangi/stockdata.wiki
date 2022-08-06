@@ -1,1 +1,4 @@
-Welcome to the stock data analysis and prediction project
+Welcome to the stock data analysis, prediction, and auto trade project.
+
+Many investors are looking to find ways to make money on day trading, they are trying to figure out when to buy and when to sell a particular stock. The auto stock trader will identify the potential points of entry and exit time throughout the day and automatically place the trade on the investor's brokerage accounts. Entry and exit points will be identified via multiple technical indicators, the algorithm also predicts the probability of profit based on historical data analysis. The auto trader will also have stop loss configured by the user. 
+ 
