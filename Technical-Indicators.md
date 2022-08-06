@@ -1,4 +1,4 @@
-* [What is MACD](https://github.com/deepaksatsangi/stockdata/wiki/macd)
+* [MACD](https://github.com/deepaksatsangi/stockdata/wiki/macd)
 * * [Create Bearish or Bullish Indicators using MACD](https://github.com/deepaksatsangi/stockdata/wiki/Create-Bearish-or-Bullish-Indicators-using-MACD)
 ***
 
