@@ -34,6 +34,8 @@ Signal Line and the MACD Histogram can be calculated also.
 
 A good site to give all formulas in excel, refer to this one also - https://fairmontequities.com/how-to-calculate-the-macd/
 
+refer [Create-Bearish-or-Bullish-Indicators-using-MACD](https://github.com/deepaksatsangi/stockdata/wiki/Create-Bearish-or-Bullish-Indicators-using-MACD)
+
 
 ​
 
