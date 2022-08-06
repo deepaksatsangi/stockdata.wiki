@@ -25,6 +25,8 @@ Finally, the following formula is used to calculate the current EMA:
 
 EMA = Closing price * multiplier + EMA (previous day) * (1-multiplier)
 
+We will get the Closing price of the stock from an API. see below a sample of the daily closing price. The last 26 records and the last 12 records are taken.
+
 ![Screen Shot 2022-08-06 at 10 54 20 AM](https://user-images.githubusercontent.com/85037096/183254282-b5a7f87b-abc9-4412-ade7-28768723a3b6.png)
 
 ​
