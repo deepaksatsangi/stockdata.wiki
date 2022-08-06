@@ -4,3 +4,7 @@
 > Identify STD (standard deviation) or look for x delta (delta will be configurable)
 1. Close the trade when you make a 50% profit i.e. $400.00
 1. Or Close the trade when you make a 200% loss i.e. $1600.00
+
+## How to collect real-time Option data?
+
+## How to do backtesting using historical Option data?
