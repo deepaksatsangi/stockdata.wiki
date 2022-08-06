@@ -20,6 +20,9 @@ Let us get started!
 * AI/ML(Machine Learning) based indicators - TBD
 * Few others - TBD
 
+## User Interface
+[User-Interface](https://github.com/deepaksatsangi/stockdata/wiki/User-Interface)
+
 ## How to collect historical data
 [Real-Time-Stock-Data-API](https://github.com/deepaksatsangi/stockdata/wiki/Real-Time-Stock-Data-API)
  
