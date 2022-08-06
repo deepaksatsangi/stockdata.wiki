@@ -17,7 +17,8 @@ Let us get started!
 * [MACD](https://github.com/deepaksatsangi/stockdata/wiki/macd)
 * * [Create Bearish or Bullish Indicators using MACD](https://github.com/deepaksatsangi/stockdata/wiki/Create-Bearish-or-Bullish-Indicators-using-MACD)
 * Use 200-day moving average indicator - TBD
-* Use Machine Learning based indicator - TBD
+* AI/ML(Machine Learning) based indicators - TBD
+* Few others - TBD
 
 ## How to collect historical data
 [Real-Time-Stock-Data-API](https://github.com/deepaksatsangi/stockdata/wiki/Real-Time-Stock-Data-API)
