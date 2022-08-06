@@ -12,4 +12,8 @@ Then, build a user interface where users can select a stock; perform historical 
 
 Let us get started!
 
+* [MACD](https://github.com/deepaksatsangi/stockdata/wiki/macd)
+* * [Create Bearish or Bullish Indicators using MACD](https://github.com/deepaksatsangi/stockdata/wiki/Create-Bearish-or-Bullish-Indicators-using-MACD)
+1. Use 200 day moving average indicator
+1. Use Machine Learning based indicator
  
