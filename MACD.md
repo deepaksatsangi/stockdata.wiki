@@ -1,15 +1,14 @@
 # What Is Moving Average Convergence Divergence (MACD)?
 MACD is used by a lot of traders since it captures multiple aspects of stock performance. It not only helps identify trends but can also measure momentum. It involves a lot more components than the technical indicators we have seen before.
 
-MACD has 3 basic information - MACD Line, Signal Line, and MACD Histogram. We will see one by one what that means.
-
-MACD Chart looks like this 
-![Screen Shot 2022-08-06 at 12 02 45 PM](https://user-images.githubusercontent.com/85037096/183256735-c860a01a-cf6b-4fb5-acfe-f047a55ff10d.png)
-
-## How to calculate MACD using historical data?
+MACD has 3 basic information. We will explain one by one all 3 of them.
 * MACD Line = (12-day EMA – 26-day EMA)
 * Signal Line = 9-day EMA of MACD Line
 * MACD Histogram = MACD Line – Signal Line
+MACD Chart looks like this 
+![Screen Shot 2022-08-06 at 12 02 45 PM](https://user-images.githubusercontent.com/85037096/183256735-c860a01a-cf6b-4fb5-acfe-f047a55ff10d.png)
+
+
 
 So we need to know how to get 12-day EMA and 26-day EMA first. 
 ## But what is EMA (Exponential Moving Average)? 
