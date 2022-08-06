@@ -1,4 +1,3 @@
-# User Interface
 * * Allow the user to add a stock symbol for which the user wanted to see bearish and bullish indicators. 
 The user would also like to see how the indicator performed historically. 
 * * So we have to run the indicator program for the last 2 years or 5 years whatever is given by the user. We will allow a backing for a maximum of 10 years.
