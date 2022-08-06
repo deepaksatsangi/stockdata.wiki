@@ -21,11 +21,11 @@ Now how to add more weight to SMA to get EMA. Basically, the formula for calcula
 
 In this case, we took 10 as the selected time period.
 
-> EMA = price(t) * k + EMA(y) * (1 - k)
-> t = today
-> y = yesterday
-> N = number of days in EMA
-> k = 2 ÷ (N - 1)
+* > EMA = price(t) * k + EMA(y) * (1 - k)
+* > t = today
+* > y = yesterday
+* > N = number of days in EMA
+* > k = 2 ÷ (N - 1)
 
 
 ​
