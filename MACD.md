@@ -6,7 +6,9 @@ MACD has 3 basic information. We will explain one by one all 3 of them.
 * Signal Line = 9-day EMA of MACD Line
 * MACD Histogram = MACD Line – Signal Line
 
-MACD Chart looks like this where the Blue line is the MACD line, the Orange line is Signal Line and Green/Red is MACD Histogram
+MACD Chart looks like this where:
+The Blue line is the MACD line, the Orange line is Signal Line and Green/Red is MACD Histogram
+
 ![Screen Shot 2022-08-06 at 12 02 45 PM](https://user-images.githubusercontent.com/85037096/183256735-c860a01a-cf6b-4fb5-acfe-f047a55ff10d.png)
 
 
