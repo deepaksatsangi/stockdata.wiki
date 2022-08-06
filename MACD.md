@@ -23,7 +23,7 @@ In this case, we took 10 as the selected time period.
 
 Finally, the following formula is used to calculate the current EMA:
 
-EMA = Closing price * multiplier + EMA (previous day) * (1-multiplier)
+`EMA = Closing price * multiplier + EMA (previous day) * (1-multiplier)`
 
 We will get the Closing price of the stock from an API. 
 See below a sample of the daily closing price. So the EMA of the last 26 records and EMA of the last 12 records are taken to calculate MACD.
