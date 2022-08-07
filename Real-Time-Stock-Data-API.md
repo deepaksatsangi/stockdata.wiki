@@ -6,19 +6,13 @@ Method: POST
 
 Sample:RequestBody:
 
-___`{`___
-
-___`"symbol": "GOOG",`___
-
-___`"periodType": "year",`___
-
-___`"period": "1",`___
-
-___`"frequencyType": "daily",`___
-
-___`"frequency": 1`___
-
-___`}`___
+{<br>
+  "symbol": "MSFT",<br>
+  "periodType": "year",<br>
+  "period": "5",<br>
+  "frequencyType": "daily",<br>
+  "frequency": 1<br>
+}
 
 
 
