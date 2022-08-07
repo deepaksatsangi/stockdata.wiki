@@ -35,6 +35,8 @@ See below a sample of the daily closing price. So the EMA of the last 26 records
 
 ![Screen Shot 2022-08-06 at 10 54 20 AM](https://user-images.githubusercontent.com/85037096/183254282-b5a7f87b-abc9-4412-ade7-28768723a3b6.png)
 
+## Identifying Bullish and Bearish Signals
+
 > Bullish Signal Line Crossovers occur when MACD Line crosses above Signal Line.
 
 > Bearish Signal Line Crossovers occur when MACD Line crosses below Signal Line.
