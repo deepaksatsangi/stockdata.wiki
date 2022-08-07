@@ -49,7 +49,7 @@ The MACD indicator is typically good for identifying three types of basic signal
 
 IMPORTANT: The strength of the move is what determines the duration of the Signal Line Crossover. Understanding and being able to analyze move strength, as well as being able to recognize false signals, is a skill that comes with experience. A general interpretation of MACD is that when MACD is positive and the histogram value is increasing, then the upside momentum is increasing. When MACD is negative and the histogram value is decreasing, then downside momentum is increasing.
 
-### Zero line crossovers
+### Zero Line Crossovers
 > Bullish Zero Line Crossovers occur when MACD Line crosses above the Zero Line and go from negative to positive.
 
 > Bearish Zero Line Crossovers occur when MACD Line crosses below the Zero Line and goes from positive to negative.
