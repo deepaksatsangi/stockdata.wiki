@@ -15,7 +15,7 @@ Let us get started!
 ## Create an Algorithm using the following technical indicators:
 
 * [MACD](https://github.com/deepaksatsangi/stockdata/wiki/macd)
-* * [Create Bearish or Bullish Indicators using MACD](https://github.com/deepaksatsangi/stockdata/wiki/Create-Bearish-or-Bullish-Indicators-using-MACD)
+* * [Application-for-MACD](https://github.com/deepaksatsangi/stockdata/wiki/Application-for-MACD)
 * Use 200-day moving average indicator - TBD
 * AI/ML(Machine Learning) based indicators - TBD
 * Few others - TBD
