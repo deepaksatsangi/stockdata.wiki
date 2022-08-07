@@ -38,19 +38,25 @@ See below a sample of the daily closing price. So the EMA of the last 26 records
 ## Identifying Bullish and Bearish Signals
 
 The MACD indicator is typically good for identifying three types of basic signals; Signal Line Crossovers, Zero Line Crossovers, and Divergence.
-
+### Signal Line Crossover
 > Bullish Signal Line Crossovers occur when MACD Line crosses above Signal Line.
 
 > Bearish Signal Line Crossovers occur when MACD Line crosses below Signal Line.
 
+> Signal Line and the MACD Histogram can be calculated also.
+
+IMPORTANT: The strength of the move is what determines the duration of the Signal Line Crossover. Understanding and being able to analyze move strength, as well as being able to recognize false signals, is a skill that comes with experience. A general interpretation of MACD is that when MACD is positive and the histogram value is increasing, then the upside momentum is increasing. When MACD is negative and the histogram value is decreasing, then downside momentum is increasing.
+
+### Zero line crossovers
 > Bullish Zero Line Crossovers occur when MACD Line crosses above the Zero Line and go from negative to positive.
 
 > Bearish Zero Line Crossovers occur when MACD Line crosses below the Zero Line and goes from positive to negative.
 
-> Signal Line and the MACD Histogram can be calculated also.
+Zero Line Crossovers have a very similar premise to Signal Line Crossovers. Instead of crossing the Signal Line, Zero Line Crossovers occur when the MACD Line crossed the Zero Line and either becomes positive (above 0) or negative (below 0).
 
-> IMPORTANT: The strength of the move is what determines the duration of Signal Line Crossover. Understanding and being able to analyze move strength, as well as being able to recognize false signals, is a skill that comes with experience. A general interpretation of MACD is that when MACD is positive and the histogram value is increasing, then the upside momentum is increasing. When MACD is negative and the histogram value is decreasing, then downside momentum is increasing.
+The first type of Zero Line Crossover to examine is the Bullish Zero Line Crossover. Bullish Zero Line Crossovers occur when the MACD Line crosses above the Zero Line and go from negative to positive.
 
+The second type of Zero Line Crossover to examine is the Bearish Zero Line Crossover. Bearish Zero Line Crossovers occur when the MACD Line crosses below the Zero Line and goes from positive to negative.
 
 ## Let's create an algorithm application for MACD
 [Application-for-MACD](https://github.com/deepaksatsangi/stockdata/wiki/Application-for-MACD)
