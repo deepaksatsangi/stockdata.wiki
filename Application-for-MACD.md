@@ -3,6 +3,8 @@ If we want to predict stock price using MACD, we need to calculate MACD first (r
 
 Application requirements:
 
+![MACD-App-Flow drawio](https://user-images.githubusercontent.com/85037096/183307751-aa233749-f967-412e-9da4-ba94e16ddfc4.png)
+
 # Backend application
 * Create an AWS lambda function using Python or Java. It would accept the parameters
 Example:
