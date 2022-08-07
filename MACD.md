@@ -44,6 +44,7 @@ The MACD indicator is typically good for identifying three types of basic signal
 > Bearish Signal Line Crossovers occur when MACD Line crosses below Signal Line.
 
 > Signal Line and the MACD Histogram can be calculated also.
+![Screen Shot 2022-08-07 at 3 09 33 PM](https://user-images.githubusercontent.com/85037096/183307166-0b6f26c1-ad26-4ef6-843e-79ae6874ce26.png)
 
 IMPORTANT: The strength of the move is what determines the duration of the Signal Line Crossover. Understanding and being able to analyze move strength, as well as being able to recognize false signals, is a skill that comes with experience. A general interpretation of MACD is that when MACD is positive and the histogram value is increasing, then the upside momentum is increasing. When MACD is negative and the histogram value is decreasing, then downside momentum is increasing.
 
