@@ -5,9 +5,14 @@ Application requirements:
 
 # Backend application
 * Create an AWS lambda function using Python or Java. It would accept the parameters
-* * priceIndicator - valid values 'historical', 'current'
-* * historicalDays - in case of priceIndicator 'historical' accept maximum 10 years (365 * 10) days; in case of 'current' make it optional.
-* * symbol - valid values US stock symbols - no validation is needed, the response will fail from backend API (Real-Time Stock Data API) if the symbol is wrong.
+Example:
+*   "symbol": "MSFT",
+*   "periodType": "year",
+*   "period": "5",
+*   "frequencyType": "daily",
+*   "frequency": 1
+
+
 * Save data into DynamoDb with 
 * * symbol // stock symbol
 * * date // the date for which the program ran, historical date.
