@@ -17,7 +17,9 @@ Example:<br>
   "frequency": 1<br>
 }
 
-The goal of this application is to identify daily `Signal Line Crossover` and `Zero Line Crossover` and save them into a database or a file for further analysis. With the above parameters given in the example, we will get one record for one day - i.e. daily 1 record of MSFT stock price starting from the last 5 years till today. So we need to move forward a minimum of 26 days to grab 26 records (as per EMA calculation) in order to create MACD lines, Signal Lines, and Histogram; and then continue for days forward and identify Signal Line Crossover and Zero Line Crossover. For daily create one record as per below and save the data into a database. The ID of the results can be a combination of all parameters above for example. id = `msftyear5daily1`. The next time again if you get the request we can create again and keep it in the database or S3 with the same id.
+The goal of this application is to identify daily `Signal Line Crossover` and `Zero Line Crossover` and save them into a database or a file for further analysis. 
+
+With the above parameters given in the example, we will get one record for one day - i.e. daily 1 record of MSFT stock price starting from the last 5 years till today. So we need to move forward a minimum of 26 days to grab 26 records (as per EMA calculation) in order to create MACD lines, Signal Lines, and Histogram; and then continue for days forward and identify Signal Line Crossover and Zero Line Crossover. For daily create one record as per below and save the data into a database. The ID of the results can be a combination of all parameters above for example. id = `msftyear5daily1`. The next time again if you get the request we can create again and keep it in the database or S3 with the same id.
 
 
 * Save data into DynamoDb with 
