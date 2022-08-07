@@ -4,11 +4,16 @@ Many investors are looking to find ways to make money on day trading but struggl
 
 Using a proprietary algorithm, which will not be a secret to investors either, the auto stock trader will identify the potential points of entry and exit throughout the day and automatically place the trade on the investor's brokerage accounts. An algorithm will be created to identify entry and exit points using multiple indicators, and predict the probability of profit based on historical data backtesting. The auto trader will also have stop loss configured by the user to protect from losses. 
 ## What we need to do:
+
 > Create an algorithm first with multiple technical indicators. 
+
 
 > Then, run the algorithm with 10 years' worth of historical data for a particular stock to get the confidence that it works and how much percentage accuracy it can predict going forward for the stock.
 
+
 > Then, build a user interface where users can select a stock; perform historical data backtesting, configure alerts and even enable automatic trade into their brokerage account.
+
+
 
 Let us get started!
 
