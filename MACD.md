@@ -37,18 +37,19 @@ See below a sample of the daily closing price. So the EMA of the last 26 records
 
 ## Identifying Bullish and Bearish Signals
 
+The MACD indicator is typically good for identifying three types of basic signals; Signal Line Crossovers, Zero Line Crossovers, and Divergence.
+
 > Bullish Signal Line Crossovers occur when MACD Line crosses above Signal Line.
 
 > Bearish Signal Line Crossovers occur when MACD Line crosses below Signal Line.
 
 > Bullish Zero Line Crossovers occur when MACD Line crosses above the Zero Line and go from negative to positive.
 
-> Bearish Zero Line Crossovers occur when MACD Line crosses below the Zero Line and go from positive to negative.
+> Bearish Zero Line Crossovers occur when MACD Line crosses below the Zero Line and goes from positive to negative.
 
 > Signal Line and the MACD Histogram can be calculated also.
 
-
-> IMPORTANT: A general interpretation of MACD is that when MACD is positive and the histogram value is increasing, then the upside momentum is increasing. When MACD is negative and the histogram value is decreasing, then downside momentum is increasing.
+> IMPORTANT: The strength of the move is what determines the duration of Signal Line Crossover. Understanding and being able to analyze move strength, as well as being able to recognize false signals, is a skill that comes with experience. A general interpretation of MACD is that when MACD is positive and the histogram value is increasing, then the upside momentum is increasing. When MACD is negative and the histogram value is decreasing, then downside momentum is increasing.
 
 
 ## Let's create an algorithm application for MACD
