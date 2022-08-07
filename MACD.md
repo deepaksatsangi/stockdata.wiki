@@ -46,9 +46,7 @@ See below a sample of the daily closing price. So the EMA of the last 26 records
 > Signal Line and the MACD Histogram can be calculated also.
 
 
-> 
-***
-IMPORTANT: A general interpretation of MACD is that when MACD is positive and the histogram value is increasing, then the upside momentum is increasing. When MACD is negative and the histogram value is decreasing, then downside momentum is increasing.
+> IMPORTANT: A general interpretation of MACD is that when MACD is positive and the histogram value is increasing, then the upside momentum is increasing. When MACD is negative and the histogram value is decreasing, then downside momentum is increasing.
 
 ***
 
