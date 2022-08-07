@@ -1,3 +1,4 @@
+## Strategy
 > When the market opens look for the market moves Up/Down after 5 minutes
 
 > Identify STD (standard deviation) or look for x delta (delta will be configurable)
