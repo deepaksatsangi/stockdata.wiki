@@ -7,7 +7,7 @@ _NOTE: It is a different module for backtesting a strategy. For this module use 
 The user will provide the following parameters:
 
 * `Symbol` // for example MSFT
-* `BeginningBalance` in $ // for example $10,000
+* `BeginningBalance` // for example $10,000
 * `Strategy` // valid value: BuyStockOnBull
 * `Quantity` // how many stocks to buy
 * `ExitOnProfit` // Sell when what % profit is gained. For example, if the stock was bought at $100.00 when the bull indicator came, the user can configure it to sell it at 15% profit - i.e. when it reaches $115.00
