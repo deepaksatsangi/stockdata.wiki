@@ -12,7 +12,7 @@ The user will provide the following parameters:
 * `frequencyType` // for example "daily",
 * `frequency` // for example 1
 
-The above parameters will be used to get MACD data.
+The above parameters will be used to get MACD data. Below additional parameters are used for backtesting the user startegy
 
 * `beginningBalance` // for example $10,0000. Give a default value of $100,000 - this indicates how much money the user has in his account. 
 * `strategy` // valid value: BuyStockOnBull // we will have more valid values later
