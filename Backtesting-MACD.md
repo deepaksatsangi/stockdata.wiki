@@ -12,11 +12,11 @@ The user will provide the following parameters:
 * `frequencyType` // for example "daily",
 * `frequency` // for example 1
 
-The above parameters will be used to get MACD data. Below additional parameters are used for backtesting the user startegy
+The above parameters will be used to get MACD data. Below additional parameters are used for backtesting the user strategy
 
 * `beginningBalance` // for example $10,0000. Give a default value of $100,000 - this indicates how much money the user has in his account. 
 * `strategy` // valid value: BuyStockOnBull // we will have more valid values later
-* `quantity` // Give values in number (100 or 200 or 50 etc.), how many stocks to buy
+* `quantity` // Give values in number (100 or 200 or 50 etc.), how many stocks to buy when the bull indicator comes
 * `exitOnProfit` // Give values in percentage (15% or 10% or 5%). Sell when what % profit is gained. For example, if the stock was bought at $100.00 when the bull indicator came, the user can configure it to sell it at 15% profit - i.e. when it reaches $115.00
 * `beginningStopLoss` // Give values in percentage (15% or 10% or 5%). For example, if the user configures as a 10% stop loss or until the Bearish indicator comes. That means selling the stock at $90.00 or whenever the bearish indicator comes. 
 * `trailingStopLoss` // Give values in percentage (15% or 10% or 5%). A trailing stop-loss is a type of market order that sets a stop-loss at a specific percentage below a stock's market price, rather than on a single value. The stop-loss then trails behind the stock as its price moves. It overrides the beginning stop loss (if provided). 
