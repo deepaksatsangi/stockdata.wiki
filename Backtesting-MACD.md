@@ -6,19 +6,19 @@ _NOTE: It is a different module for backtesting a strategy. For this module use 
 
 The user will provide the following parameters:
 
-* `Symbol` // for example MSFT
-* `BeginningBalance` // for example $10,0000. Give a default value of $100,000 - this indicates how much money the user has in his account. 
-* `Strategy` // valid value: BuyStockOnBull // we will have more valid values later
-* `Quantity` // Give values in number (100 or 200 or 50 etc.), how many stocks to buy
-* `ExitOnProfit` // Give values in percentage (15% or 10% or 5%). Sell when what % profit is gained. For example, if the stock was bought at $100.00 when the bull indicator came, the user can configure it to sell it at 15% profit - i.e. when it reaches $115.00
-* `BeginningStopLoss` // Give values in percentage (15% or 10% or 5%). For example, if the user configures as a 10% stop loss or until the Bearish indicator comes. That means selling the stock at $90.00 or whenever the bearish indicator comes. 
-* `TrailingStopLoss` // Give values in percentage (15% or 10% or 5%). A trailing stop-loss is a type of market order that sets a stop-loss at a specific percentage below a stock's market price, rather than on a single value. The stop-loss then trails behind the stock as its price moves. It overrides the beginning stop loss (if provided). 
+* `symbol` // for example MSFT
+* `beginningBalance` // for example $10,0000. Give a default value of $100,000 - this indicates how much money the user has in his account. 
+* `strategy` // valid value: BuyStockOnBull // we will have more valid values later
+* `quantity` // Give values in number (100 or 200 or 50 etc.), how many stocks to buy
+* `exitOnProfit` // Give values in percentage (15% or 10% or 5%). Sell when what % profit is gained. For example, if the stock was bought at $100.00 when the bull indicator came, the user can configure it to sell it at 15% profit - i.e. when it reaches $115.00
+* `beginningStopLoss` // Give values in percentage (15% or 10% or 5%). For example, if the user configures as a 10% stop loss or until the Bearish indicator comes. That means selling the stock at $90.00 or whenever the bearish indicator comes. 
+* `trailingStopLoss` // Give values in percentage (15% or 10% or 5%). A trailing stop-loss is a type of market order that sets a stop-loss at a specific percentage below a stock's market price, rather than on a single value. The stop-loss then trails behind the stock as its price moves. It overrides the beginning stop loss (if provided). 
 For example, if the stock price is $100.00 when you bought it (you bought it because of a bullish indicator) and TrailingStopLoss is given as 5%, the stock moves above $100 keeping the latest values for the calculation of 5%. That means if the stock reaches $110, now 5% TrailingStopLoss means 5% of 110 i.e. sell it when it reaches $105.50. So stop loss started from $95 and now it reached to $105.50 because the profit continues. NOTE: You keep the highest values of the stock for trailing stop loss calculation - that means if it reaches $110.00 that becomes the value but now the stock started to go down, you will wait till the trailing stop loss hits from the highest saved value $110.
-* symbol // "MSFT",
-* periodType // "year",
-* period // "5",
-* frequencyType // "daily",
-* frequency // 1
+* `symbol` // "MSFT",
+* `periodType` // "year",
+* `period` // "5",
+* `frequencyType` // "daily",
+* `frequency` // 1
 
 
 Generate the .csv file for now for testing purposes. When we start saving into the database then generate .csv file from UI on user's request.
