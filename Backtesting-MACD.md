@@ -2,6 +2,8 @@
 ## Buy The Stock
 Provide a capability to do the backtesting of MACD bullish and bearish indicators starting from the beginning (the start date). Assume if the user might have bought the stock whenever the bull indicator came in the last 5 years, then how much profit or loss the user might have made to date. In the backtesting, the user can configure to buy every time the Bull indicator comes and sell it when x% of profit is gained or x% of losses incurred. 
 
+_NOTE: It is a different module for backtesting a strategy. For this module use the .csv file or the saved data generated before from the MACD module._ 
+
 The user will provide the following parameters:
 
 * Symbol // for example MSFT
