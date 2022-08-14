@@ -11,6 +11,9 @@ The user will provide the following parameters:
 * `period` // for example "5",
 * `frequencyType` // for example "daily",
 * `frequency` // for example 1
+
+The above parameters will be used to get MACD data.
+
 * `beginningBalance` // for example $10,0000. Give a default value of $100,000 - this indicates how much money the user has in his account. 
 * `strategy` // valid value: BuyStockOnBull // we will have more valid values later
 * `quantity` // Give values in number (100 or 200 or 50 etc.), how many stocks to buy
