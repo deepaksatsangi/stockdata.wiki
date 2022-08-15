@@ -1,7 +1,6 @@
-* Allow the user to add a stock symbol for which the user wanted to see bearish and bullish indicators. 
-The user would also like to see how the indicator performed historically. 
-* So we have to run the indicator program for the last 2 years or 5 years whatever is given by the user. We will allow a backing for a maximum of 10 years.
-* Plot MACD chart with indicator sign bearish or bullish
-![Screen Shot 2022-08-06 at 12 02 45 PM](https://user-images.githubusercontent.com/85037096/183256735-c860a01a-cf6b-4fb5-acfe-f047a55ff10d.png)
-* Below the chart raw data is in the table.
-* Allow user to download the raw data in a .csv file
+Create a User Interface, the landing page would not require any authentication or registration. The landing page will show a table of bearish and bullish indicators with a date when it was given and what is the % price increased for bullish and how much % the price decreased for bearish indicators. Keep following fields. Sort by Date descending.
+
+_Symbol,    Date,    Indicator (Bullish or Bearish), Price,  Last Price,  Profit_ <br>
+ _MSFT, 08/10/2022, Bullish,282,290,2.83%_
+      
+Provide a link to the symbol to show full details of the last 5 years' above data. 
